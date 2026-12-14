@@ -7,6 +7,8 @@
 <p align="center"><strong>Family internet controls for your home UniFi network</strong><br>
 An independent iPhone app built with Swift and SwiftUI · iOS 18+</p>
 
+<p align="center"><a href="https://apps.apple.com/gb/app/unifam/id6840214832"><strong>Download UniFam on the App Store</strong></a></p>
+
 Group a child’s phone, laptop and games console under one profile. At dinner, pause internet access for that profile in one tap. When you’re ready, resume access without having to find each device in UniFi.
 
 <p align="center">
