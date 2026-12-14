@@ -1,0 +1,17 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.dSYM*
+*.log
+.env*
+*.p8
+*.pem
+*.p12
+*.cer
+*.mobileprovision
+*.keychain*
+Secrets*.xcconfig
